@@ -2,25 +2,19 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "pnpm: update n8n",
+      "label": "local: update n8n",
       "type": "shell",
       "command": "pnpm",                              
       "args": ["update", "-g"],              
     },
     {
-      "label": "npm: update nodes",
+      "label": "local: update nodes",
       "type": "shell",
       "command": "npm",                              
       "args": ["update", "--save"],              
     },
     {
-      "label": "pnpm: build",
-      "type": "shell",
-      "command": "pnpm",                              
-      "args": ["build"],              
-    },
-    {
-      "label": "pnpm: run n8n dev",
+      "label": "local: run n8n dev",
       "type": "shell",
       "command": "$env:N8N_LOG_LEVEL='debug'; $env:N8N_DEV_RELOAD='true'; $env:NODE_TLS_REJECT_UNAUTHORIZED='0'; n8n start",
       "problemMatcher": [],
@@ -29,6 +23,13 @@
         "panel": "dedicated",
         "clear": true
       }
-    }
+    },
+    {
+      "label": "local: publish",
+      "type": "shell",
+      "command": "pnpm",                              
+      "args": ["run", "release"],              
+    },
+
   ]
 }
