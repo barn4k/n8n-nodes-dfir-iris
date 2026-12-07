@@ -35,10 +35,10 @@ const fields = [
 ];
 
 const properties: INodeProperties[] = [
-	icase.rCaseSocId,
-	icase.rCaseCustomer,
-	icase.rCaseName,
-	icase.rCaseDescription,
+	{...icase.caseSocId, required: true},
+	{...icase.caseCustomer, required: true},
+	{...icase.caseName, required: true},
+	{...icase.caseDescription, required: true},
 	{
 		displayName: 'Additional Fields',
 		name: 'additionalFields',

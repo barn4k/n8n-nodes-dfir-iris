@@ -12,9 +12,8 @@ import { types } from '../../helpers';
 import * as icase from './commonDescription';
 
 const properties: INodeProperties[] = [
-	icase.rCaseId,
-	icase.rCaseDescription,
-
+	{...icase.caseId, required: true},
+	{...icase.caseDescription, required: true},
 	{
 		displayName: 'Options',
 		name: 'options',

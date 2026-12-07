@@ -31,7 +31,7 @@ const fields = [
 ];
 
 const properties: INodeProperties[] = [
-	local.rAlertId,
+	{ ...local.alertId, required: true },
 	{
 		displayName: 'Target Case ID',
 		name: 'case_id',

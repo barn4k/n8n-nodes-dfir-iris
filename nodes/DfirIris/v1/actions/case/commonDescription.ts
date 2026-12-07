@@ -7,14 +7,6 @@ export const caseId: INodeProperties = {
 	default: '',
 };
 
-export const rCaseId: INodeProperties = {
-	displayName: 'Case ID',
-	name: 'case_id',
-	type: 'number',
-	default: '',
-	required: true,
-};
-
 export const caseIds: INodeProperties = {
 	displayName: 'Case IDs',
 	name: 'case_ids',
@@ -29,15 +21,6 @@ export const caseSocId: INodeProperties = {
 	type: 'string',
 	description: 'A SOC ticket reference',
 	default: '',
-};
-
-export const rCaseSocId: INodeProperties = {
-	displayName: 'Case SOC ID',
-	name: 'case_soc_id',
-	type: 'string',
-	description: 'A SOC ticket reference',
-	default: '',
-	required: true,
 };
 
 export const caseCustomer: INodeProperties = {
@@ -64,32 +47,11 @@ export const caseCustomerF: INodeProperties = {
 	default: '',
 };
 
-export const rCaseCustomer: INodeProperties = {
-	displayName: 'Case Customer Name or ID',
-	name: 'case_customer',
-	type: 'options',
-	description:
-		'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
-	typeOptions: {
-		loadOptionsMethod: 'getCustomers',
-	},
-	default: '',
-	required: true,
-};
-
 export const caseName: INodeProperties = {
 	displayName: 'Case Name',
 	name: 'case_name',
 	type: 'string',
 	default: '',
-};
-
-export const rCaseName: INodeProperties = {
-	displayName: 'Case Name',
-	name: 'case_name',
-	type: 'string',
-	default: '',
-	required: true,
 };
 
 export const caseDescription: INodeProperties = {
@@ -100,18 +62,6 @@ export const caseDescription: INodeProperties = {
 		rows: 4,
 	},
 	default: '',
-	description: 'Minimum 2 characters',
-};
-
-export const rCaseDescription: INodeProperties = {
-	displayName: 'Case Description',
-	name: 'case_description',
-	type: 'string',
-	typeOptions: {
-		rows: 4,
-	},
-	default: '',
-	required: true,
 	description: 'Minimum 2 characters',
 };
 

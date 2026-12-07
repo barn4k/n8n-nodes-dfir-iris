@@ -16,7 +16,7 @@ import { types, utils } from '../../helpers';
 import * as local from './commonDescription';
 
 const properties: INodeProperties[] = [
-	local.rAlertIds,
+	{...local.alertIds, required: true},
 	{
 		displayName: 'Additional Fields',
 		name: 'additionalFields',

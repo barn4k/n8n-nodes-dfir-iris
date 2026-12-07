@@ -13,7 +13,7 @@ import { types, utils } from '../../helpers';
 import * as local from './commonDescription';
 
 const properties: INodeProperties[] = [
-	local.rAlertId,
+	{ ...local.alertId, required: true },
 	{
 		displayName: 'Look Into Closed Alerts',
 		name: 'closedAlerts',
