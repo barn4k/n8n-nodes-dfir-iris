@@ -1,6 +1,5 @@
 import type { INodeProperties } from 'n8n-workflow';
 import { TLP } from '../../helpers/types';
-// import { TLP, TLPName, TLPValue } from '../../helpers/types';
 
 export const iocId: INodeProperties = {
 	displayName: 'IOC Name or ID',

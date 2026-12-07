@@ -53,10 +53,6 @@ const properties: INodeProperties[] = [
 	{ ...local.alertSeverity, required: true },
 	{ ...local.alertStatus, required: true },
 	{ ...local.alertTitle, required: true },
-	// local.rAlertCustomer,
-	// local.rAlertSeverity,
-	// local.rAlertStatus,
-	// local.rAlertTitle,
 	{
 		displayName: 'Additional Fields',
 		name: 'additionalFields',

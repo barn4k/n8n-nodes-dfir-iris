@@ -9,14 +9,6 @@ export const alertId: INodeProperties = {
 	default: '',
 };
 
-export const rAlertId: INodeProperties = {
-	displayName: 'Alert ID',
-	name: 'alert_id',
-	type: 'string',
-	default: '',
-	required: true,
-};
-
 export const alertStatus: INodeProperties = {
 	displayName: 'Alert Status',
 	name: 'alert_status_id',
@@ -58,48 +50,6 @@ export const alertStatus: INodeProperties = {
 	default: 1,
 };
 
-export const rAlertStatus: INodeProperties = {
-	displayName: 'Alert Status',
-	name: 'alert_status_id',
-	type: 'options',
-	options: [
-		{
-			name: 'Unspecified',
-			value: 1,
-		},
-		{
-			name: 'New',
-			value: 2,
-		},
-		{
-			name: 'Assigned',
-			value: 3,
-		},
-		{
-			name: 'In Progress',
-			value: 4,
-		},
-		{
-			name: 'Pending',
-			value: 5,
-		},
-		{
-			name: 'Closed',
-			value: 6,
-		},
-		{
-			name: 'Merged',
-			value: 7,
-		},
-		{
-			name: 'Escalated',
-			value: 8,
-		},
-	],
-	default: 1,
-	required: true,
-};
-
 export const alertSeverity: INodeProperties = {
 	displayName: 'Alert Severity',
 	name: 'alert_severity_id',
@@ -133,40 +83,6 @@ export const alertSeverity: INodeProperties = {
 	default: 2,
 };
 
-export const rAlertSeverity: INodeProperties = {
-	displayName: 'Alert Severity',
-	name: 'alert_severity_id',
-	type: 'options',
-	options: [
-		{
-			name: 'Medium',
-			value: 1,
-		},
-		{
-			name: 'Unspecified',
-			value: 2,
-		},
-		{
-			name: 'Informational',
-			value: 3,
-		},
-		{
-			name: 'Low',
-			value: 4,
-		},
-		{
-			name: 'High',
-			value: 5,
-		},
-		{
-			name: 'Critical',
-			value: 6,
-		},
-	],
-	default: 2,
-	required: true,
-};
-
 export const alertResolutionStatus: INodeProperties = {
 	displayName: 'Alert Resolution Status',
 	name: 'alert_resolution_status_id',
@@ -192,6 +108,10 @@ export const alertResolutionStatus: INodeProperties = {
 			name: 'Unknown',
 			value: 5,
 		},
+		{
+			name: 'Legitimate',
+			value: 6,
+		},
 	],
 	default: 5,
 };
@@ -203,16 +123,6 @@ export const alertIds: INodeProperties = {
 	description: 'Comma-separated list of alert IDs',
 	placeholder: '1,2,3',
 	default: '',
-};
-
-export const rAlertIds: INodeProperties = {
-	displayName: 'Alert IDs',
-	name: 'alert_ids',
-	type: 'string',
-	description: 'Comma-separated list of alert IDs',
-	placeholder: '1,2,3',
-	default: '',
-	required: true,
 };
 
 export const alertClassification: INodeProperties = {
@@ -304,19 +214,6 @@ export const alertCustomer: INodeProperties = {
 		loadOptionsMethod: 'getCustomers',
 	},
 	default: '',
-};
-
-export const rAlertCustomer: INodeProperties = {
-	displayName: 'Alert Customer Name or ID',
-	name: 'alert_customer_id',
-	type: 'options',
-	description:
-		'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
-	typeOptions: {
-		loadOptionsMethod: 'getCustomers',
-	},
-	default: '',
-	required: true,
 };
 
 export const alertDescription: INodeProperties = {
@@ -421,14 +318,6 @@ export const alertTitle: INodeProperties = {
 	name: 'alert_title',
 	type: 'string',
 	default: '',
-};
-
-export const rAlertTitle: INodeProperties = {
-	displayName: 'Alert Title',
-	name: 'alert_title',
-	type: 'string',
-	default: '',
-	required: true,
 };
 
 export const alertAssets: INodeProperties = {

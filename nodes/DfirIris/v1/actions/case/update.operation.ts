@@ -34,7 +34,7 @@ const fields = [
 ];
 
 const properties: INodeProperties[] = [
-	icase.rCaseId,
+	{...icase.caseId, required: true},
 	{
 		displayName: 'Additional Fields',
 		name: 'additionalFields',

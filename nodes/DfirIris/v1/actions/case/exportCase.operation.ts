@@ -10,7 +10,9 @@ import { updateDisplayOptions } from 'n8n-workflow';
 import { apiRequest } from '../../transport';
 import * as icase from './commonDescription';
 
-const properties: INodeProperties[] = [icase.rCaseId];
+const properties: INodeProperties[] = [
+	{...icase.caseId, required: true},
+];
 
 const displayOptions = {
 	show: {

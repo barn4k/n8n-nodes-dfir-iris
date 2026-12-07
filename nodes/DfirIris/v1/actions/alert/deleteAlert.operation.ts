@@ -14,7 +14,6 @@ import * as local from './commonDescription';
 
 const properties: INodeProperties[] = [
 	{ ...local.alertId, required: true },
-	// local.rAlertId,
 	{
 		displayName: 'Options',
 		name: 'options',

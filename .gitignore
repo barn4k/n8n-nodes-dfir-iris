@@ -11,3 +11,4 @@ test.ps1
 Debug.md
 .claude
 .env
+package-lock.json
