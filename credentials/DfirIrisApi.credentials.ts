@@ -41,11 +41,11 @@ export class DfirIrisApi implements ICredentialType {
 			type: 'options',
 			description: 'The API version to use',
 			options: [
-				// {
-				// 	name: 'v2.0.2',
-				// 	value: '2.0.2',
-				// 	description: 'API for DFIR IRIS v2.3.x',
-				// },
+				{
+					name: 'v2.1.0',
+					value: '2.1.0',
+					description: 'API for DFIR IRIS v3.0.x',
+				},
 				{
 					name: 'v2.0.4',
 					value: '2.0.4',
@@ -92,7 +92,7 @@ export class DfirIrisApi implements ICredentialType {
 	test: ICredentialTestRequest = {
 		request: {
 			baseURL: '={{$credentials?.isHttp ? "http://" : "https://" }}{{$credentials?.host}}',
-			url: '/api/ping',
+			url: '={{$credentials?.apiVersion === "2.0.4" ? "/api/ping" : "/api/v2/ping"}}',
 			skipSslCertificateValidation:
 				'={{$credentials?.isHttp ? true : $credentials?.allowUnauthorizedCerts}}',
 		},
