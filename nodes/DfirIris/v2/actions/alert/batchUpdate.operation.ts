@@ -30,8 +30,9 @@ const properties: INodeProperties[] = [
 			...local.alertContextProps,
 			local.alertCustomer,
 			local.alertDescription,
-			local.alertResolutionStatus,
+			local.alertOwner, // No property in API schema
 			local.alertNote,
+			local.alertResolutionStatus,
 			local.alertSeverity,
 			...local.alertSourceProps,
 			local.alertStatus,

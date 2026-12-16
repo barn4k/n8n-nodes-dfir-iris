@@ -116,6 +116,39 @@ export const alertResolutionStatus: INodeProperties = {
 	default: 5,
 };
 
+export const alertResolutionStatusFilter: INodeProperties = {
+	displayName: 'Alert Resolution Status',
+	name: 'alert_resolution_id',
+	type: 'options',
+	options: [
+		{
+			name: 'False Positive',
+			value: 1,
+		},
+		{
+			name: 'True Positive With Impact',
+			value: 2,
+		},
+		{
+			name: 'True Positive Without Impact',
+			value: 3,
+		},
+		{
+			name: 'Not Applicable',
+			value: 4,
+		},
+		{
+			name: 'Unknown',
+			value: 5,
+		},
+		{
+			name: 'Legitimate',
+			value: 6,
+		},
+	],
+	default: 5,
+};
+
 export const alertIds: INodeProperties = {
 	displayName: 'Alert IDs',
 	name: 'alert_ids',
@@ -244,7 +277,7 @@ export const alertStartDate: INodeProperties = {
 	hint: 'e.g. 2023-03-26T03:00:30',
 };
 export const alertNote: INodeProperties = {
-	displayName: 'Alert Note',
+	displayName: 'Alert Resolution Note',
 	name: 'alert_note',
 	type: 'string',
 	default: '',
@@ -257,6 +290,14 @@ export const alertSource: INodeProperties = {
 	type: 'string',
 	default: '',
 	description: 'Source of the alert (where it comes from). You can use part of the string for filtering.',
+};
+
+export const alertSourceRef: INodeProperties = {
+	displayName: 'Alert Source Reference',
+	name: 'source_reference', // should be 'alert_source_ref', but it's not working
+	type: 'string',
+	default: '',
+	description: "You can use part of the string",
 };
 
 export const alertOwner: INodeProperties = {

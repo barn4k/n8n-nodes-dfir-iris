@@ -61,9 +61,10 @@ const properties: INodeProperties[] = [
 			local.alertIds,
 			local.alertIocs,
 			local.alertOwner,
-			// local.alertResolutionStatus, // filter not work
+			local.alertResolutionStatusFilter,
 			local.alertSeverity,
 			{ ...local.alertSource, description: "You can use part of the string" },
+			local.alertSourceRef,
 			local.alertStartDate,
 			local.alertStatus,
 			{ ...local.alertTags, description: "You can use part of the string" },

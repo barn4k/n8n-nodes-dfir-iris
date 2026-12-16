@@ -125,10 +125,7 @@ export async function apiRequestAll(
 	irisLogger.info('req options: ', {options});
 	do {
 		try {
-			responseData = await this.helpers.httpRequestWithAuthentication.call(this, 'dfirIrisApi', {
-				...options,
-				rejectUnauthorized: true,
-			});
+			responseData = await this.helpers.httpRequestWithAuthentication.call(this, 'dfirIrisApi', options);
 		} catch (error) {
 			throw new NodeApiError(this.getNode(), error as JsonObject);
 		}
@@ -141,8 +138,17 @@ export async function apiRequestAll(
 		irisLogger.info('next_page: ', responseData.data.next_page);
 		irisLogger.info('last_page: ', responseData.data.last_page);
 		irisLogger.info('total: ', responseData.data.total);
-
-		returnData.push(...responseData.data[propKey]);
+		
+		if (propKey in responseData.data && Array.isArray(responseData.data[propKey])){
+			returnData.push(...responseData.data[propKey]);
+		} else {
+			throw new NodeApiError(this.getNode(), 
+			responseData as JsonObject, 
+			{
+				message: responseData?.message || 'Unexpected response from API'
+			});
+		}
+		
 
 		irisLogger.info(`max_items: ${max_items}`);
 		irisLogger.info(`returnData.length: ${returnData.length}`);
