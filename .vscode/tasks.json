@@ -5,24 +5,28 @@
       "label": "local: update n8n",
       "type": "shell",
       "command": "pnpm",                              
-      "args": ["update", "-g"],              
+      "args": ["update", "-g"],       
+      "detail": "update n8n version to the latest"          
     },
     {
       "label": "local: update nodes",
       "type": "shell",
       "command": "npm",                              
-      "args": ["update", "--save"],              
+      "args": ["update", "--save"],     
+       "detail": "update node package versions"                 
     },
     {
       "label": "local: build in watch mode",
       "type": "shell",
       "command": "pnpm",                              
       "args": ["build:watch"],         
+      "detail": "build custom node in watch mode"
     },
     {
       "label": "local: run n8n dev",
       "type": "shell",
       "command": "$env:N8N_LOG_LEVEL='debug'; $env:N8N_DEV_RELOAD='true'; $env:NODE_TLS_REJECT_UNAUTHORIZED='0'; n8n start",
+      "detail": "run n8n in dev mode",
       "problemMatcher": [],
       "presentation": {
         "reveal": "always",
@@ -34,7 +38,8 @@
       "label": "local: publish",
       "type": "shell",
       "command": "pnpm",                              
-      "args": ["run", "release"],              
+      "args": ["run", "release"],  
+      "detail": "do not update version manually"            
     },
 
   ]
