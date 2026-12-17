@@ -31,7 +31,7 @@ export async function apiRequest(
 
 	const disableSslChecks = credentials.isHttp
 		? true
-		: (credentials.allowUnauthorizedCerts as boolean);
+		: (credentials.ignoreSSLIssues as boolean);
 
 	let options: IHttpRequestOptions = {
 		method,
@@ -98,7 +98,7 @@ export async function apiRequestAll(
 	let proceed = true;
 	const disableSslChecks = credentials.isHttp
 		? true
-		: (credentials.allowUnauthorizedCerts as boolean);
+		: (credentials.ignoreSSLIssues as boolean);
 
 	query.page = start_page;
 	query.per_page = max_items > 0 && max_items < 100 ? max_items : 100;

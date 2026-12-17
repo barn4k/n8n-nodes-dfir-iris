@@ -53,10 +53,10 @@ export class DfirIrisApi implements ICredentialType {
 				},
 			],
 		},
-		// eslint-disable-next-line @n8n/community-nodes/credential-password-field
+
 		{
 			displayName: 'Ignore SSL Issues',
-			name: 'allowUnauthorizedCerts',
+			name: 'ignoreSSLIssues',
 			type: 'boolean',
 			description: 'Whether to connect even if SSL certificate validation is not possible',
 			default: false,
@@ -94,7 +94,7 @@ export class DfirIrisApi implements ICredentialType {
 			baseURL: '={{$credentials?.isHttp ? "http://" : "https://" }}{{$credentials?.host}}',
 			url: '/api/ping',
 			skipSslCertificateValidation:
-				'={{$credentials?.isHttp ? true : $credentials?.allowUnauthorizedCerts}}',
+				'={{$credentials?.isHttp ? true : $credentials?.ignoreSSLIssues}}',
 		},
 	};
 }
