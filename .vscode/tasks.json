@@ -4,23 +4,34 @@
     {
       "label": "local: update n8n",
       "type": "shell",
-      "command": "pnpm",                              
-      "args": ["update", "-g"],       
-      "detail": "update n8n version to the latest"          
+      "command": "pnpm",
+      "args": [
+        "update",
+        "-g"
+      ],
+      "detail": "update n8n version to the latest",
+      "problemMatcher": []
     },
     {
       "label": "local: update nodes",
       "type": "shell",
-      "command": "npm",                              
-      "args": ["update", "--save"],     
-       "detail": "update node package versions"                 
+      "command": "npm",
+      "args": [
+        "update",
+        "--save"
+      ],
+      "detail": "update node package versions",
+      "problemMatcher": []
     },
     {
       "label": "local: build in watch mode",
       "type": "shell",
-      "command": "pnpm",                              
-      "args": ["build:watch"],         
-      "detail": "build custom node in watch mode"
+      "command": "pnpm",
+      "args": [
+        "build:watch"
+      ],
+      "detail": "build custom node in watch mode",
+      "problemMatcher": []
     },
     {
       "label": "local: run n8n dev",
@@ -37,10 +48,13 @@
     {
       "label": "local: publish",
       "type": "shell",
-      "command": "pnpm",                              
-      "args": ["run", "release"],  
-      "detail": "do not update version manually"            
-    },
-
+      "command": "pnpm",
+      "args": [
+        "run",
+        "release"
+      ],
+      "detail": "do not update version manually",
+      "problemMatcher": []
+    }
   ]
 }
