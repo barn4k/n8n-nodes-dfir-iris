@@ -51,7 +51,7 @@ export const resource: INodeProperties[] = [
 				action: `Add activity log to ${thisRes}`,
 			},
 			{
-				name: 'Count Cases',
+				name: 'Count',
 				value: 'countCases',
 				description: `Get amount of ${thisRes}s`,
 				action: `Get amount of ${thisRes}s`,
@@ -69,7 +69,7 @@ export const resource: INodeProperties[] = [
 				action: `Export ${thisRes} as JSON`,
 			},
 			{
-				name: 'Filter Cases',
+				name: 'Filter',
 				value: 'filterCases',
 				description: `Filter ${thisRes}s`,
 				action: `Filter ${thisRes}s`,

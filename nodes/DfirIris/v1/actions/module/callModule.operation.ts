@@ -35,9 +35,8 @@ const properties: INodeProperties[] = [
 			loadOptionsDependsOn: ['type'],
 		},
 		default: '',
-		// eslint-disable-next-line n8n-nodes-base/node-param-description-wrong-for-dynamic-options
 		description:
-			'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a> with syntax: "hook_name;manual_hook_ui_name;module_name"',
+			'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
 	},
 	{
 		displayName: 'Module Targets',

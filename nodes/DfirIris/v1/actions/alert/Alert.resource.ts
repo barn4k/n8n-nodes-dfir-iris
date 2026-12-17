@@ -63,7 +63,7 @@ export const resource: INodeProperties[] = [
 				action: `Update multiple ${thisRes}s`,
 			},
 			{
-				name: 'Count Alerts',
+				name: 'Count',
 				value: 'countAlerts',
 				description: `Get amount of ${thisRes}s`,
 				action: `Get amount of ${thisRes}s`,
@@ -75,7 +75,7 @@ export const resource: INodeProperties[] = [
 				action: `Delete ${thisRes}`,
 			},
 			{
-				name: 'Filter Alerts',
+				name: 'Filter',
 				value: 'filterAlerts',
 				description: `Filter ${thisRes}s`,
 				action: `Filter ${thisRes}s`,

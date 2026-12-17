@@ -25,37 +25,37 @@ export const resource: INodeProperties[] = [
         },
         options: [
             {
-                name: 'Create Timeline Event',
+                name: 'Create',
                 value: 'addEvent',
                 action: `Create Timeline Event`,
             },
             {
-                name: 'Delete Timeline Event',
+                name: 'Delete',
                 value: 'deleteEvent',
                 action: `Delete Timeline Event`,
             },
             {
-                name: 'Fetch Timeline Event',
+                name: 'Fetch',
                 value: 'fetchEvent',
                 action: `Fetch Timeline Event`,
             },
             {
-                name: 'Flag or Unflag Timeline Event',
+                name: 'Flag or Unflag',
                 value: 'flagEvent',
                 action: `Flag or Unflag Timeline Event`,
             },
             {
-                name: 'Get Timeline State',
+                name: 'Get State',
                 value: 'getTimelineState',
                 action: `Get Timeline State`,
             },
             {
-                name: 'Query Timeline',
+                name: 'Query',
                 value: 'queryTimeline',
                 action: `Query Timeline`,
             },
             {           
-                name: 'Update Timeline Event',
+                name: 'Update',
                 value: 'updateEvent',
                 action: `Update Timeline Event`,
             },

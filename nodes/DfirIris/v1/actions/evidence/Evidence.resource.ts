@@ -23,27 +23,27 @@ export const resource: INodeProperties[] = [
         },
         options: [
             {
-                name: 'Create Evidence',
+                name: 'Create',
                 value: 'createEvidence',
                 action: `Create Evidence`,
             },
             {
-                name: 'Delete Evidence',
+                name: 'Delete',
                 value: 'deleteEvidence',
                 action: `Delete Evidence`,
             },
             {
-                name: 'Get Evidence',
+                name: 'Get',
                 value: 'getEvidence',
                 action: `Get Evidence`,
             },
             {
-                name: 'List Evidences',
+                name: 'List',
                 value: 'listEvidences',
                 action: `List Evidences`,
             },
             {           
-                name: 'Update Evidence',
+                name: 'Update',
                 value: 'updateEvidence',
                 action: `Update Evidence`,
             },

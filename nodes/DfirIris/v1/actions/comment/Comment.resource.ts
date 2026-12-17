@@ -36,8 +36,8 @@ export const resource: INodeProperties[] = [
 			{
 				name: 'Get Many',
 				value: 'getAll',
-				description: 'Get comments',
-				action: 'Get comments',
+				description: 'Get many comments',
+				action: 'Get many comments',
 			},
 			{
 				name: 'Delete',

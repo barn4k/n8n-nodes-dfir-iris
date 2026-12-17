@@ -43,8 +43,8 @@ export const resource: INodeProperties[] = [
 			{
 				name: 'Get Many',
 				value: 'getAll',
-				description: 'Get multiple assets',
-				action: 'Get multiple assets',
+				description: 'Get many assets',
+				action: 'Get many assets',
 			},
 			{
 				name: 'Update',
