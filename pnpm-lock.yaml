@@ -19,11 +19,11 @@ importers:
         specifier: 9.39.4
         version: 9.39.4(jiti@2.7.0)
       prettier:
-        specifier: 3.8.3
-        version: 3.8.3
+        specifier: 3.10.3
+        version: 3.10.3
       release-it:
-        specifier: 21.2.0
-        version: 21.2.0(@types/node@20.19.30)
+        specifier: 21.3.0
+        version: 21.3.0(@types/node@20.19.30)
       typescript:
         specifier: 5.9.3
         version: 5.9.3
@@ -2681,13 +2681,13 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.6.2:
-    resolution: {integrity: sha512-I7AIg5boAr5R0FFtJ6rCfD+LFsWHp81dolrFD8S79U9tb8Az2nGrJncnMSnys+bpQJfRUzqs9hnA81OAA3hCuQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
-  prettier@3.8.3:
-    resolution: {integrity: sha512-7igPTM53cGHMW8xWuVTydi2KO233VFiTNyF5hLJqpilHfmn8C8gPf+PS7dUT64YcXFbiMGZxS9pCSxL/Dxm/Jw==}
+  prettier@3.6.2:
+    resolution: {integrity: sha512-I7AIg5boAr5R0FFtJ6rCfD+LFsWHp81dolrFD8S79U9tb8Az2nGrJncnMSnys+bpQJfRUzqs9hnA81OAA3hCuQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -2750,8 +2750,8 @@ packages:
   reflect-metadata@0.2.2:
     resolution: {integrity: sha512-urBwgfrvVP/eAyXx4hluJivBKzuEbSQs9rKWCrCkbSxNv8mxPcUZKeuoF3Uy4mJl3Lwprp6yy5/39VWigZ4K6Q==}
 
-  release-it@21.2.0:
-    resolution: {integrity: sha512-3VQ4bfHm89eG1dFtlfITE065w2VXysJ7dtMaYvrghV91nG+blpDHWSLx+lcAbY0eQ1pVwy9hRtbShNWhbTv4ow==}
+  release-it@21.3.0:
+    resolution: {integrity: sha512-VxZgLND3X79Hdwpf7IOayKJJO7QYEAcxdFoi3cLeG5x3gLSf6V/wh8XGmg3TQp0eBsBI94uwNmp46svSHFl52g==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -4464,7 +4464,7 @@ snapshots:
 
   '@types/node-fetch@2.6.13':
     dependencies:
-      '@types/node': 18.19.130
+      '@types/node': 20.19.30
       form-data: 4.0.7
 
   '@types/node@18.19.130':
@@ -4474,7 +4474,6 @@ snapshots:
   '@types/node@20.19.30':
     dependencies:
       undici-types: 6.21.0
-    optional: true
 
   '@types/parse-path@7.1.0':
     dependencies:
@@ -6126,9 +6125,9 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.6.2: {}
+  prettier@3.10.3: {}
 
-  prettier@3.8.3: {}
+  prettier@3.6.2: {}
 
   protocols@2.0.3: {}
 
@@ -6190,7 +6189,7 @@ snapshots:
 
   reflect-metadata@0.2.2: {}
 
-  release-it@21.2.0(@types/node@20.19.30):
+  release-it@21.3.0(@types/node@20.19.30):
     dependencies:
       '@inquirer/prompts': 8.8.2(@types/node@20.19.30)
       '@octokit/rest': 22.0.1
@@ -6491,8 +6490,7 @@ snapshots:
 
   undici-types@5.26.5: {}
 
-  undici-types@6.21.0:
-    optional: true
+  undici-types@6.21.0: {}
 
   undici@7.30.2: {}
 
